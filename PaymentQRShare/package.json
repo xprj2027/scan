@@ -1,0 +1,16 @@
+{
+  "name": "payment-qr-share",
+  "version": "1.0.0",
+  "description": "Payment QR Share over WebSockets",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}
