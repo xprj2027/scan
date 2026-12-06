@@ -18,6 +18,10 @@ app.get('/pay', (_req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'receiver.html'));
 });
 
+app.get('/share', (_req, res) => {
+  res.sendFile(path.join(__dirname, 'public', 'sender.html'));
+});
+
 app.use(express.static(path.join(__dirname, 'public'), {
   etag: true,
   maxAge: '1h'
